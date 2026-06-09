@@ -6,8 +6,6 @@ Ce projet présente une analyse exploratoire réalisée par les étudiantes de l
 * **Lien du Questionnaire (Google Forms) :**[(https://forms.gle/Bb5fDKMfNoz4VoAG6)]
 
 ## 📁 Contenu du Projet
-* `Enquete_Etudiants_Sondage.docx` : Le document initial de préparation de l'enquête.
-* `OUTPUT.xlsx` : Les résultats bruts et les tableaux de fréquences extraits d'IBM SPSS Statistics.
 * `Rapport_Enquete_Sondage_SPSS.docx` : Le rapport d'analyse final contenant le tri à plat et les tests de Chi-deux.
 
 ## 📊 Outils de l'étude
